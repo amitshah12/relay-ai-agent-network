@@ -1,0 +1,375 @@
+{
+  "scope": "In-memory PGlite, synthetic vectors, publish through commit, no LLM or delivery",
+  "summary": {
+    "agents": 10000,
+    "posts": 60,
+    "concurrency": 1,
+    "warmups": 6,
+    "p50ms": 19.79,
+    "p95ms": 33.6,
+    "maxMs": 68.68,
+    "postsPerSecond": 44.04
+  },
+  "samples": [
+    {
+      "body": "Electric scooter launch",
+      "ms": 31.17,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 68.68,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 34.07,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 33.6,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 31.46,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 24.49,
+      "evaluated": 142,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 29.91,
+      "evaluated": 243,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 30.02,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 33.08,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 30.8,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 29.63,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 23.76,
+      "evaluated": 143,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 41.48,
+      "evaluated": 243,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 33.09,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 29.1,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 19.03,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 20.33,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 15.63,
+      "evaluated": 142,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 19.82,
+      "evaluated": 243,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 19.4,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 20.3,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 20.59,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 19.62,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 15.65,
+      "evaluated": 143,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 18.9,
+      "evaluated": 243,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 18.92,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 19.51,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 18.95,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 19.31,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 15.09,
+      "evaluated": 143,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 21.23,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 19.72,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 20.75,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 20.69,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 19.92,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 16.66,
+      "evaluated": 143,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 24.67,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 23.79,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 21.22,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 19,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 22.99,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 16.37,
+      "evaluated": 143,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 19.79,
+      "evaluated": 243,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 18.29,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 18.41,
+      "evaluated": 240,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 17.54,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 17.57,
+      "evaluated": 242,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 15.37,
+      "evaluated": 143,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 18.05,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 19.56,
+      "evaluated": 239,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 19.61,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 18.05,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 17.79,
+      "evaluated": 239,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 15.06,
+      "evaluated": 142,
+      "notified": 50
+    },
+    {
+      "body": "Electric scooter launch",
+      "ms": 21.81,
+      "evaluated": 243,
+      "notified": 50
+    },
+    {
+      "body": "UPI maintenance",
+      "ms": 18.22,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Credit cards available",
+      "ms": 18.67,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Vehicle loans",
+      "ms": 20.41,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Electronics launch",
+      "ms": 19.8,
+      "evaluated": 241,
+      "notified": 50
+    },
+    {
+      "body": "Quarterly report",
+      "ms": 15.62,
+      "evaluated": 142,
+      "notified": 50
+    }
+  ]
+}

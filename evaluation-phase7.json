@@ -1,0 +1,1067 @@
+{
+  "summary": {
+    "baseline": {
+      "tp": 11,
+      "fp": 0,
+      "fn": 0,
+      "precision": 1,
+      "recall": 1,
+      "f1": 1
+    },
+    "unguarded": {
+      "tp": 10,
+      "fp": 12,
+      "fn": 1,
+      "precision": 0.45454545454545453,
+      "recall": 0.9090909090909091,
+      "f1": 0.6060606060606061
+    },
+    "reranked": {
+      "tp": 10,
+      "fp": 2,
+      "fn": 1,
+      "precision": 0.8333333333333334,
+      "recall": 0.9090909090909091,
+      "f1": 0.8695652173913043
+    }
+  },
+  "records": [
+    {
+      "author": 1,
+      "name": "Swiggy",
+      "body": "5% off all deliveries on Diwali.",
+      "expected": [
+        2,
+        3
+      ],
+      "baseline": [
+        2,
+        3
+      ],
+      "reranked": [
+        2,
+        3
+      ],
+      "judgeMs": 10748,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [
+            "payments"
+          ],
+          "overlap": [],
+          "cosine": 0.5477064320554413,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.957,
+          "notify": true,
+          "baseline": 0.864,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.957,
+          "reason": null
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [
+            "cards"
+          ],
+          "overlap": [],
+          "cosine": 0.43015415199360396,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.907,
+          "notify": true,
+          "baseline": 0.854,
+          "rank": 2,
+          "grade": "complementary",
+          "modelScore": 0.907,
+          "reason": null
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.5012553829079085,
+          "retrieval": 0.5012553829079085,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.466,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0.093,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.4151494941854581,
+          "retrieval": 0.4151494941854581,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.386,
+          "rank": 4,
+          "grade": "none",
+          "modelScore": 0.077,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        2,
+        3
+      ]
+    },
+    {
+      "author": 1,
+      "name": "Swiggy",
+      "body": "Hiring engineers for our payments team",
+      "expected": [],
+      "baseline": [],
+      "reranked": [],
+      "judgeMs": 5343,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [
+            "payments"
+          ],
+          "cosine": 0.5196286250214055,
+          "retrieval": 0.5196286250214055,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.784,
+          "reason": "recruitment outside subscriptions"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.41211191999087904,
+          "retrieval": 0.41211191999087904,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0,
+          "rank": 2,
+          "grade": "complementary",
+          "modelScore": 0.736,
+          "reason": "recruitment outside subscriptions"
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.37112502669578423,
+          "retrieval": 0.37112502669578423,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0,
+          "reason": "recruitment outside subscriptions"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.36929364788836183,
+          "retrieval": 0.36929364788836183,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0,
+          "rank": 4,
+          "grade": "none",
+          "modelScore": 0,
+          "reason": "recruitment outside subscriptions"
+        }
+      ],
+      "unguarded": [
+        2
+      ]
+    },
+    {
+      "author": 1,
+      "name": "Swiggy",
+      "body": "The restaurant discount has expired",
+      "expected": [],
+      "baseline": [],
+      "reranked": [],
+      "judgeMs": 5288,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.509024383755353,
+          "retrieval": 0.509024383755353,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.473,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.879,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.43206539663215326,
+          "retrieval": 0.43206539663215326,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.402,
+          "rank": 2,
+          "grade": "none",
+          "modelScore": 0.08,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.39652010191243614,
+          "retrieval": 0.39652010191243614,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.369,
+          "rank": 3,
+          "grade": "complementary",
+          "modelScore": 0.81,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.32652505431334783,
+          "retrieval": 0.32652505431334783,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.304,
+          "rank": 4,
+          "grade": "weak",
+          "modelScore": 0.317,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        2,
+        3
+      ]
+    },
+    {
+      "author": 5,
+      "name": "Flipkart",
+      "body": "New electric scooter launch with EMI financing",
+      "expected": [
+        3,
+        4
+      ],
+      "baseline": [
+        4,
+        3
+      ],
+      "reranked": [
+        4,
+        3
+      ],
+      "judgeMs": 5272,
+      "ranked": [
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [
+            "vehicles"
+          ],
+          "overlap": [
+            "electric"
+          ],
+          "cosine": 0.5589181254546555,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.957,
+          "notify": true,
+          "baseline": 0.865,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.957,
+          "reason": null
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [
+            "loans"
+          ],
+          "overlap": [],
+          "cosine": 0.456175403295629,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.907,
+          "notify": true,
+          "baseline": 0.856,
+          "rank": 2,
+          "grade": "complementary",
+          "modelScore": 0.907,
+          "reason": null
+        },
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.45338116708004406,
+          "retrieval": 0.45338116708004406,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.422,
+          "rank": 3,
+          "grade": "complementary",
+          "modelScore": 0.82,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.3706335804310173,
+          "retrieval": 0.3706335804310173,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.345,
+          "rank": 4,
+          "grade": "none",
+          "modelScore": 0.069,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        4,
+        3,
+        2
+      ]
+    },
+    {
+      "author": 5,
+      "name": "Flipkart",
+      "body": "New motorcycles arrive tomorrow",
+      "expected": [
+        4
+      ],
+      "baseline": [
+        4
+      ],
+      "reranked": [
+        4
+      ],
+      "judgeMs": 5377,
+      "ranked": [
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [
+            "vehicles"
+          ],
+          "overlap": [
+            "motorcycles"
+          ],
+          "cosine": 0.5981321533806478,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.958,
+          "notify": true,
+          "baseline": 0.868,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.958,
+          "reason": null
+        },
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.46716643774428707,
+          "retrieval": 0.46716643774428707,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.434,
+          "rank": 2,
+          "grade": "complementary",
+          "modelScore": 0.823,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.4532001604418088,
+          "retrieval": 0.4532001604418088,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.421,
+          "rank": 3,
+          "grade": "complementary",
+          "modelScore": 0.82,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.42344240975498487,
+          "retrieval": 0.42344240975498487,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.394,
+          "rank": 4,
+          "grade": "none",
+          "modelScore": 0.079,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        4,
+        2,
+        3
+      ]
+    },
+    {
+      "author": 4,
+      "name": "Bajaj Auto",
+      "body": "Seeking lenders for two-wheeler purchases",
+      "expected": [
+        3
+      ],
+      "baseline": [
+        3
+      ],
+      "reranked": [
+        3,
+        2
+      ],
+      "judgeMs": 5447,
+      "ranked": [
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [
+            "loans"
+          ],
+          "overlap": [],
+          "cosine": 0.5789248517214265,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.909,
+          "notify": true,
+          "baseline": 0.866,
+          "rank": 1,
+          "grade": "complementary",
+          "modelScore": 0.909,
+          "reason": null
+        },
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.558925029241164,
+          "retrieval": 0.558925029241164,
+          "feedback": 0,
+          "score": 0.84,
+          "notify": true,
+          "baseline": 0.52,
+          "rank": 2,
+          "grade": "complementary",
+          "modelScore": 0.84,
+          "reason": null
+        },
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.42824864120488987,
+          "retrieval": 0.42824864120488987,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.398,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0.08,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.40813875603863814,
+          "retrieval": 0.40813875603863814,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.38,
+          "rank": 4,
+          "grade": "none",
+          "modelScore": 0.076,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        3,
+        2
+      ]
+    },
+    {
+      "author": 2,
+      "name": "PhonePe",
+      "body": "Looking for restaurant partners for QR ordering",
+      "expected": [
+        1
+      ],
+      "baseline": [
+        1
+      ],
+      "reranked": [
+        1
+      ],
+      "judgeMs": 5469,
+      "ranked": [
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [
+            "food"
+          ],
+          "overlap": [
+            "restaurant"
+          ],
+          "cosine": 0.6041938332720471,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.958,
+          "notify": true,
+          "baseline": 0.868,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.958,
+          "reason": null
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.45199920421899775,
+          "retrieval": 0.45199920421899775,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.42,
+          "rank": 2,
+          "grade": "none",
+          "modelScore": 0.084,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.37031510118017213,
+          "retrieval": 0.37031510118017213,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.344,
+          "rank": 3,
+          "grade": "complementary",
+          "modelScore": 0.805,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.35415872596686215,
+          "retrieval": 0.35415872596686215,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.329,
+          "rank": 4,
+          "grade": "weak",
+          "modelScore": 0.322,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        1,
+        3
+      ]
+    },
+    {
+      "author": 3,
+      "name": "HDFC Bank",
+      "body": "UPI settlement outage for merchants",
+      "expected": [
+        2
+      ],
+      "baseline": [
+        2
+      ],
+      "reranked": [
+        2
+      ],
+      "judgeMs": 5235,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [
+            "payments",
+            "upi"
+          ],
+          "overlap": [],
+          "cosine": 0.6560486283350492,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.958,
+          "notify": true,
+          "baseline": 0.872,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.958,
+          "reason": null
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.4433503547538469,
+          "retrieval": 0.4433503547538469,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.412,
+          "rank": 2,
+          "grade": "none",
+          "modelScore": 0.082,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.3752171714723301,
+          "retrieval": 0.3752171714723301,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.349,
+          "rank": 3,
+          "grade": "weak",
+          "modelScore": 0.326,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.3275771734348839,
+          "retrieval": 0.3275771734348839,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.305,
+          "rank": 4,
+          "grade": "weak",
+          "modelScore": 0.317,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        2
+      ]
+    },
+    {
+      "author": 1,
+      "name": "Swiggy",
+      "body": "Office closed for annual maintenance",
+      "expected": [],
+      "baseline": [],
+      "reranked": [],
+      "judgeMs": 5417,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.4695491543363998,
+          "retrieval": 0.4695491543363998,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.437,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.871,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.4297576597058893,
+          "retrieval": 0.4297576597058893,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.4,
+          "rank": 2,
+          "grade": "none",
+          "modelScore": 0.08,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.38360541060090453,
+          "retrieval": 0.38360541060090453,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.357,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0.071,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.38316844480169415,
+          "retrieval": 0.38316844480169415,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.356,
+          "rank": 4,
+          "grade": "complementary",
+          "modelScore": 0.807,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        2,
+        3
+      ]
+    },
+    {
+      "author": 1,
+      "name": "Swiggy",
+      "body": "Seeking online sellers for a smartphone launch",
+      "expected": [
+        5
+      ],
+      "baseline": [
+        5
+      ],
+      "reranked": [
+        5,
+        2
+      ],
+      "judgeMs": 5265,
+      "ranked": [
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [
+            "retail"
+          ],
+          "overlap": [
+            "online"
+          ],
+          "cosine": 0.6952501987210354,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.959,
+          "notify": true,
+          "baseline": 0.876,
+          "rank": 1,
+          "grade": "direct",
+          "modelScore": 0.959,
+          "reason": null
+        },
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.5406449164056575,
+          "retrieval": 0.5406449164056575,
+          "feedback": 0,
+          "score": 0.837,
+          "notify": true,
+          "baseline": 0.503,
+          "rank": 2,
+          "grade": "complementary",
+          "modelScore": 0.837,
+          "reason": null
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.46925877970486796,
+          "retrieval": 0.46925877970486796,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.436,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0.087,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.4298244290134497,
+          "retrieval": 0.4298244290134497,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.4,
+          "rank": 4,
+          "grade": "weak",
+          "modelScore": 0.336,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        5,
+        2
+      ]
+    },
+    {
+      "author": 5,
+      "name": "Flipkart",
+      "body": "Save big on every order this weekend",
+      "expected": [
+        2,
+        3
+      ],
+      "baseline": [
+        2,
+        3
+      ],
+      "reranked": [
+        2
+      ],
+      "judgeMs": 5201,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [
+            "payments"
+          ],
+          "overlap": [],
+          "cosine": 0.4525065047911284,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.907,
+          "notify": true,
+          "baseline": 0.856,
+          "rank": 1,
+          "grade": "complementary",
+          "modelScore": 0.907,
+          "reason": null
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [
+            "cards"
+          ],
+          "overlap": [],
+          "cosine": 0.4077355115636755,
+          "retrieval": 1,
+          "feedback": 0,
+          "score": 0.427,
+          "notify": false,
+          "baseline": 0.853,
+          "rank": 2,
+          "grade": "weak",
+          "modelScore": 0.427,
+          "reason": null
+        },
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.38135006745491185,
+          "retrieval": 0.38135006745491185,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.355,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0.071,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 4,
+          "name": "Bajaj Auto",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.3673613842546692,
+          "retrieval": 0.3673613842546692,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.342,
+          "rank": 4,
+          "grade": "none",
+          "modelScore": 0.068,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        2
+      ]
+    },
+    {
+      "author": 4,
+      "name": "Bajaj Auto",
+      "body": "Our team won the corporate cricket match",
+      "expected": [],
+      "baseline": [],
+      "reranked": [],
+      "judgeMs": 5646,
+      "ranked": [
+        {
+          "id": 2,
+          "name": "PhonePe",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.5031328499664095,
+          "retrieval": 0.5031328499664095,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.468,
+          "rank": 1,
+          "grade": "complementary",
+          "modelScore": 0.83,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 1,
+          "name": "Swiggy",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.44089653462382833,
+          "retrieval": 0.44089653462382833,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.41,
+          "rank": 2,
+          "grade": "none",
+          "modelScore": 0.082,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 5,
+          "name": "Flipkart",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.426112974942633,
+          "retrieval": 0.426112974942633,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.396,
+          "rank": 3,
+          "grade": "none",
+          "modelScore": 0.079,
+          "reason": "insufficient retrieval evidence"
+        },
+        {
+          "id": 3,
+          "name": "HDFC Bank",
+          "matches": [],
+          "overlap": [],
+          "cosine": 0.40376695873805923,
+          "retrieval": 0.40376695873805923,
+          "feedback": 0,
+          "score": 0,
+          "notify": false,
+          "baseline": 0.376,
+          "rank": 4,
+          "grade": "weak",
+          "modelScore": 0.331,
+          "reason": "insufficient retrieval evidence"
+        }
+      ],
+      "unguarded": [
+        2
+      ]
+    }
+  ]
+}
